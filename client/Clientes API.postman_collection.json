@@ -1,0 +1,138 @@
+{
+	"info": {
+		"_postman_id": "3b4cbab1-35a6-40c5-afcf-1789764872eb",
+		"name": "Clientes API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "20086938"
+	},
+	"item": [
+		{
+			"name": "New todos los clientes",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": " {\r\n    \"productName\": \"Arroz\"\r\n }"
+				},
+				"url": {
+					"raw": "http://localhost:8090/api/clientes",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8090",
+					"path": [
+						"api",
+						"clientes"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Request tipo-documento / numero-documento",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": " {\r\n    \"productName\": \"Arroz\"\r\n }"
+				},
+				"url": {
+					"raw": "http://localhost:8090/api/clientes/tipo-documento/C/numero-documento/23445322",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8090",
+					"path": [
+						"api",
+						"clientes",
+						"tipo-documento",
+						"C",
+						"numero-documento",
+						"1023456789"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Request numero-documento",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": " {\r\n    \"productName\": \"Arroz\"\r\n }"
+				},
+				"url": {
+					"raw": "http://localhost:8090/api/clientes/numero-documento/1023456789",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8090",
+					"path": [
+						"api",
+						"clientes",
+						"numero-documento",
+						"1023456789"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Request numero-documento ERROR",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": " {\r\n    \"productName\": \"Arroz\"\r\n }"
+				},
+				"url": {
+					"raw": "http://localhost:8090/api/clientes/numero-documento/102345678",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8090",
+					"path": [
+						"api",
+						"clientes",
+						"numero-documento",
+						"102345678"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
